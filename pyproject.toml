@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "condmsp"
+version = "0.1.0"
+description = "Condition-informed prediction and resource-aware synthesis planning"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.15.3",
+    "scikit-learn==1.5.1",
+    "pymatgen==2025.6.14",
+    "joblib==1.5.1",
+    "threadpoolctl==3.6.0",
+]
+
+[project.optional-dependencies]
+llm = [
+    "torch==2.3.1",
+    "transformers==4.45.2",
+    "peft==0.11.1",
+    "trl==0.9.6",
+    "accelerate==1.10.1",
+    "bitsandbytes==0.47.0",
+    "datasets==4.8.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["condmsp*"]
