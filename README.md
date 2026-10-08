@@ -1,6 +1,4 @@
-# CondMSP
-
-**Condition-Informed Prediction and Resource-Aware Selection for Inorganic Materials Synthesis Planning**
+# CondMSP: Condition-Informed and Resource-Aware Inorganic Materials Synthesis Planning
 
 ## Abstract
 
