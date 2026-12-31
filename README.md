@@ -11,8 +11,8 @@ Materials synthesis planning (MSP) connects AI-driven materials discovery to exp
 Python 3.10, PyTorch 2.3.1, and a CUDA-capable NVIDIA GPU. Package versions are pinned in [pyproject.toml](pyproject.toml).
 
 ```bash
-git clone https://github.com/HeewoongNoh/CondMSP.git
-cd CondMSP
+git clone https://github.com/HeewoongNoh/CondMSP-Official.git
+cd CondMSP-Official
 conda env create -f environment.yml
 conda activate condmsp
 ```
