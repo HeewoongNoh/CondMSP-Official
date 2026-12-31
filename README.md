@@ -21,14 +21,20 @@ Access to `meta-llama/Meta-Llama-3.1-8B-Instruct` and Hugging Face authenticatio
 
 ## Inference
 
-Run inference with your trained SOP QLoRA adapter:
+Download the SOP QLoRA adapter:
+
+```bash
+hf download HeewoongNoh/Llama-3.1-8B-CondMSP-adapters --include "sop/*" --local-dir checkpoints
+```
+
+Run inference on the test set:
 
 ```bash
 python scripts/predict.py --task sop --adapter checkpoints/sop \
   --input data/sop_test_chat.jsonl --output outputs/sop_test.jsonl
 ```
 
-Pretrained checkpoints and datasets are not currently included. Inputs are JSONL records with `id` and chat-format `messages`; SOP inputs include the target, precursors, and predicted conditions.
+`data/sop_test_chat.jsonl` contains the 918 test targets. Inputs are JSONL records with `id` and chat-format `messages`; SOP inputs include the target, precursors, and predicted conditions. Training datasets are not currently included.
 
 ## Training
 
